@@ -24,7 +24,7 @@ class DemoCore extends Module with Core {
         )
         val audio = new AudioV0()
         val host = new HostV0()
-        val input = new InputV0()
+        val input = new InputBasicV0()
     })
 
     bindExtModule("demo_core", io, Map(
